@@ -1,8 +1,13 @@
 #Lab-3. Tower
 
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드1.JPG]]
-[[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드2.JPG]]
+
+Tower Lab
+
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드3.JPG]]
+
+개념 설명
+
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드4.JPG]]
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드5.JPG]]
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드6.JPG]]
