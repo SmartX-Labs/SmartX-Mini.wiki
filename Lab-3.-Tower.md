@@ -62,10 +62,30 @@ https://my.vmware.com/web/vmware/free#desktop_end_user_computing/vmware_workstat
 
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드9.JPG]]
 
+http://ftp.daumkakao.com/ubuntu-releases/14.04/ubuntu-14.04.4-desktop-amd64.iso
+
+가상 머신 생성을 위해서는 게스트 OS 설치를 위한 이미지 파일이 필요합니다.
+위의 링크를 통해 우분투 리눅스 14.04 버전을 다운 받은 뒤 이미지 파일의 경로를 지정해줍니다.
+아직 최신 버전인 16.04에 대응하지 못하는 소프트웨어들이 있기에 14.04 버전을 활용합니다.
+
 
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드10.JPG]]
+
+Control Tower에서 활용할 계정 정보와 저장 공간의 경로와 그 크기 등을 설정해줌으로써 설치를 마무리합니다.
+해당 내용은 각자의 상황에 맞춰 적절하게 입력해주시면 됩니다.
+
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드11.JPG]]
+
+이후 자동적으로 OS 설치 및 계정 생성이 진행되며 완료시 위의 그림과 같은 로그인 화면을 만나게 됩니다.
+이제 Control Tower(VM)에 접속하여 몇 가지 환경 설정을 진행합시다.
+
+
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드12.JPG]]
+
+apt-get을 이용하여 패키지 설치를 진행할 경우 기본값으로는 우분투 공식 아카이브를 통해 내려받게끔 설정되어 있지만
+이따금씩 지나치게 느린 속도로 작업에 문제가 생길 때가 있습니다.
+
+
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드13.JPG]]
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드14.JPG]]
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드15.JPG]]
