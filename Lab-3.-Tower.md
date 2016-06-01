@@ -1,4 +1,4 @@
 Test
 
 
-![Test](https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드4.JPG)
+![Test](https://github.com/SmartX-Labs/Mini/tree/master/Lab-3.%20Tower/Tower_Lab_v1.3.pdf)
