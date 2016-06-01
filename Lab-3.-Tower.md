@@ -13,7 +13,7 @@ Control Tower 내부는 다시 각각의 기능에 따라 네 가지 Center로 �
 다양한 가상화 기술들은 기존의 작업 환경과 무관하게 격리된 실습 환경을 손쉽게 구성하고 이후 배포 및 제거 등에도 용이합니다.
 VM을 통해 환경을 통일하고, Container를 활용하여 손쉽게 다양한 기능을 배포받아 실행할 수 있습니다.
 
-각각의 기술에 대한 개념 설명은 이후 보다 자세히 설명하도록 하겠습니다.
+각각의 기술에 대한 개념은 이후 추가로 설명하도록 하겠습니다.
 
 
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드4.JPG]]
@@ -32,13 +32,37 @@ Visibility Center에서는 Kafka Broker에 새로운 메세지가 도착할 경�
 
 예제를 활용하여 원하는 데이터를 수집하고 이를 적절히 처리하여 결과물을 내놓는 방식의 서비스도 제공할 수 있을 것으로 기대합니다.
 
-
-
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드5.JPG]]
+
+실습의 순서는 Control Tower와 Visibility Center를 순차적으로 구축한 뒤, Visibility Center의 Operation Data Visibility Service 예제 진행을 위해 NUC의 상태 정보 수집을 위한 Container를 추가로 실행하고 환경에 따른 설정 후 결과 화면을 확인하는 것으로 진행됩니다.
+
+## Control Tower 구축
+
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드6.JPG]]
+출처 wikipedia
+간략히 요약하면 Hypervisor는 하나의 컴퓨터에서 여러 OS를 돌릴 수 있게 해주는 프로그램으로 생각할 수 있습니다.
+호스트 OS 위에서 여러 게스트 OS가 동작함으로써 격리된 다양한 환경을 다룰 수 있습니다.
+VMWare Workstation Player는 VMWare사가 제공하는 여러 솔루션 중 개인 사용자에게 무료로 제공되는 버전입니다.
+시중에 다양한 무료 하이퍼바이저(VirtualBox 등)가 있으니 상황에 따라 맞춰서 사용하셔도 무관합니다.
+
+
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드7.JPG]]
+
+https://my.vmware.com/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/12_0
+위의 링크로 접속하여 각자 PC 환경에 따라 윈도우 또는 리눅스 버전의 VMWare Workstation Player 설치 파일을 다운 받고
+실행시킨 뒤 초기 설정 그대로 next 버튼을 눌러 설치를 완료하시면 됩니다.
+다른 하이퍼바이저를 사용할 경우엔 가상 머신의 네트워크 설정은 NAT를 이용하게끔 하셔야 합니다.
+
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드8.JPG]]
+
+설치 완료 후 VMWare Workstation Player를 실행하면, 
+무료 버전의 사용을 위해 e-mail 주소를 입력하고 이를 통해 주기적으로 날아오는 광고 메일을 받아 보시게 됩니다 (...)
+수신 여부는 나중으로 미뤄두고, 좋은 소프트웨어를 무료로 사용하는 입장이니 감사한 마음으로 주소를 입력합시다.
+그 뒤 메인화면에서 Create a New Virtual Machine를 클릭하여 새로운 가상 머신을 생성합니다.
+
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드9.JPG]]
+
+
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드10.JPG]]
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드11.JPG]]
 [[https://github.com/SmartX-Labs/Mini/blob/master/images/3.TowerLab/슬라이드12.JPG]]
