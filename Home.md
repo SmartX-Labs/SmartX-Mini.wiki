@@ -36,3 +36,9 @@ SmartX Labs는 누구나 손쉽게 IoT-Cloud 환경을 구축하고 경험할 �
 ###6.
 ###7.
 ###[8. SDN Lab](https://github.com/SmartX-Labs/Mini/wiki/Lab-8.-SDN)
+* SDN Lab은 SDN Network에 대한 이해화 지금껏 구성된 Playground에서 SDN 제어기를 통해 Playground의 Network를 전반적으로 다뤄보는 과정을 담고 있습니다.
+이 실습에서는 크게 두가지 시나리오를 담고있는데, OpenFlow를 지원하는 스위치가 있는 경우와 Mininet을 통해 간접적으로 SDN network를 경험해볼 수 있는 경우로 나뉘어져 있습니다.  
+* 내용은 아래의 세 섹션으로 구성되어 있습니다.
+ * Control Tower 구축
+ * Visibility Center 구축
+ * Use case: Operation Data Visibility Service
