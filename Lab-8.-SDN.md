@@ -11,7 +11,7 @@
 (아직 버전 관리에 미숙하여 적절한 버전명으로 보기 어려우나 향후 개선을 위하여 기존의 기록 그대로 남겨둡니다.)
 
 ###0.2 (May 2016)
-* Slide Download: [SDN_Lab_v0.2.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-8.%20SDN/SDN_Lab_v0.2%20.pdf)
+* Slide Download: [SDN_Lab_v0.2.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-8.%20SDN/SDN%20Lab_v0.2.pdf)
 * Release Note
  * Network Emulaotr(Mininet)을 이용하는 버전으로 수정
 
