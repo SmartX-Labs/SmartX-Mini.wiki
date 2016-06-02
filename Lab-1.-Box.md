@@ -1,5 +1,5 @@
 #Box Lab in SmartX Labs
-* Tower Lab은 앞선 Lab에서 구축한 Playground의 관제를 위한 Control Tower의 개념을 이해하고 실제로 구축하는 과정입니다. 이를 위해 Kafka를 통해 수집한 상태 정보 데이터를 시각화하는 예제를 포함하고 있습니다.
+* Box Lab은 이후 진행할 SmartX Labs을 위한 Lab으로써, Box 내부에 가상 스위치 OpenvSwitch, 하이퍼바이저 KVM, 그리고 Docker Container 환경을 구축합니다. 또한 Box Lab은 구축한 환경에서 OpenvSwitch를 활용하여 KVM으로 생성한 VM과 Docker로 생성한 Container의 연결을 목표합니다.
 
 * 내용은 아래의 네 섹션으로 구성되어 있습니다.
  * 가상스위치 OpenvSwitch를 활용한 Bridge 생성 및 연결
@@ -10,29 +10,39 @@
 ##Slides Release History
 (아직 버전 관리에 미숙하여 적절한 버전명으로 보기 어려우나 향후 개선을 위하여 기존의 기록 그대로 남겨둡니다.)
 
-###1.3.0 (May 2016)
-* Slide Download: [Tower_Lab_v1.3.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-3.%20Tower/Tower_Lab_v1.3.pdf)
-* Release Note
- * 실습 내용 전체를 포괄할 수 있도록 Lab 명칭 변경 (Build → Tower)
- * Hypervisor에 대한 개념 설명 중 ESXi와 혼동하여 잘못 작성되었던 오류 수정
- 
-###1.2.0 (May 2016)
-* Slide Downloaad: [Build_Lab_v1.2.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-3.%20Tower/Build_Lab_v1.2.pdf)
-* Release Note
- * NUC에 대한 상태 정보 모니터링 추가를 위해 Flume agent를 동작 시키는 Docker Container 관련 내용 추가
- * Lab의 실습 순서 변경에 따라 이 랩에서는 Control Tower에 대해 보다 집중할 수 있게끔 내용 정리
 
-###1.1.0 (May 2016)
-* Slide Download: [Build_Lab_v1.1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-3.%20Tower/Build_Lab_v1.1.pdf)
+###0.8 (April 2016, written by 남택호)
+* Slide Download: [Box_Lab_v0.8.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-1.%20Box/Box_Lab_v0.8.pdf)
 * Release Note
- * Flume agent 실행에 필요한 명령어 중 파워포인트 자동 완성으로 인해 발생한 오타 수정
- * 간헐적으로 apt-get 사용시 느린 다운로드 속도로 문제가 발생하여 source 주소를 daum의 ftp 주소로 변경하는 내용 추가
+ * Box Lab 최종본 작성: 실습 진행 중 발생한 이슈에 대한 개선사항 추가, Docker Container Command 관련 이슈 해결
 
-###1.0.0 (May 2016)
-* Slide Download: [Build_Lab_v1.0.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-3.%20Tower/Build_Lab_v1.0.pdf)
+###0.7 (April 2016, written by 남택호)
+* Slide Download: [Box_Lab_v0.7.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-1.%20Box/Box_Lab_v0.7.pdf)
 * Release Note
- * Build Lab 초안 작성: 전체 개요 설명을 위한 그림과 Control Tower 구축과 이를 검증하기 위한 서비스 예제 추가
+ * Box Lab 검수 및 수정: Outline 추가, 검수자 피드백 반영 및 자료 개선, 오탈자 수정
 
-###0.1.0 (April 2016)
+###0.6 (April 2016, written by 남택호)
+* Slide Download: [Box_Lab_v0.6.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-1.%20Box/Box_Lab_v0.6.pdf)
 * Release Note
- * (구)Playground Lab 최종본 작성: 전체 Playground를 구성하는 박스에 대한 소프트웨어 설치 및 설정
+ * Box Lab 개선 및 편집: 추가 설명자료 편집 및 단어 교정, History 작성
+
+###0.5 (March 2016, written by 남택호)
+* Slide Download: [Box_Lab_v0.5.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-1.%20Box/Box_Lab_v0.5.pdf)
+* Release Note
+ * Box Lab 초안 작성: Functions Lab(구 Box Lab) 자료 이전 및 세부자료 수정
+
+###0.4 (October 2015, written by 윤희범)
+* Release Note
+ * Functions Lab(구 Box Lab) 최종본 작성: Ver 0.3 자료 개선 및 실제 실습에 사용할 최종자료 편집
+
+###0.3 (October 2015, written by 배정주)
+* Release Note
+ * Functions Lab(구 Box Lab) 초안 작성: Ver 0.2 자료 개선 및 전반적인 편집
+
+###0.2 (September 2015, written by 윤희범)
+* Release Note
+ * Functions Lab(구 Box Lab) 작성: KVM 관련 자료 초안 작성
+
+###0.1 (September 2015, written by 배정주)
+* Release Note
+ * Functions Lab(구 Box Lab) 작성: OpenVswitch, Docker 관련 자료 초안 작성
