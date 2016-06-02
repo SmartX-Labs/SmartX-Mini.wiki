@@ -25,4 +25,4 @@ SmartX Labs는 누구나 손쉽게 IoT-Cloud 환경을 구축하고 경험할 �
 ###5.
 ###6.
 ###7.
-###8.
+###[8. SDN Lab](https://github.com/SmartX-Labs/Mini/wiki/Lab-8.-SDN)
