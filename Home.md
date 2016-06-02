@@ -6,7 +6,7 @@ SmartX Labs는 누구나 손쉽게 IoT-Cloud 환경을 구축하고 경험할 �
 문의: mini@smartx.kr
 
 ###[1. Box Lab](https://github.com/SmartX-Labs/Mini/wiki/Lab-1.-Box)
-* Box Lab은 이후 진행할 SmartX Labs을 위한 Lab으로써, Box 내부에 가상 스위치 OpenvSwitch, 하이퍼바이저 KVM, 그리고 Docker Container 환경을 구축합니다. 또한 Box Lab은 구축한 환경에서 OpenvSwitch를 활용하여 KVM으로 생성한 VM과 Docker로 생성한 Container의 연결을 목표합니다.
+* Box Lab은 이후 진행할 SmartX Labs을 위한 Lab으로서, Box 내부에 가상 스위치 OpenvSwitch, 하이퍼바이저 KVM, 그리고 Docker Container 환경을 구축합니다. 또한 Box Lab은 구축한 환경에서 OpenvSwitch를 활용하여 KVM으로 생성한 VM과 Docker로 생성한 Container의 연결을 목표합니다.
 
 * 내용은 아래의 네 섹션으로 구성되어 있습니다.
  * 가상스위치 OpenvSwitch를 활용한 Bridge 생성 및 연결
@@ -38,11 +38,23 @@ SmartX Labs는 누구나 손쉽게 IoT-Cloud 환경을 구축하고 경험할 �
  * Appendix: Docker private registry 사용해보기
 
 ###5.
-###6.
-###7.
+###[6. Cluster Lab](https://github.com/SmartX-Labs/Mini/wiki/Lab-6.-Cluster)
+* Cluster Lab은 클라우드에서 여러 대의 머신을 마치 하나의 컴퓨터인 것처럼 활용할 수 있게 해주는 Mesos와 HDFS, 그리고 이러한 컴퓨팅 자원을 활용한 빅 데이터 분석 도구의 예로 Spark와 Zeppelin에 대해 알아보고 설치해보는 과정입니다.
+* 내용은 아래의 네 섹션으로 구성성되어 있으며, HDFS 설치는 난이도가 높으므로 희망자에 한해 진행할 수 있습니다.
+ * 각 소프트웨어들의 개요
+ * Mesos 설치
+ * Spark와 Zeppelin 설치
+ * HDFS 설치 (선택)
+
+###[7. Analytics Lab]
+* Analytics Lab은 Cluster Lab에서 구축한 분석 엔진을 활용하여 빅 데이터 처리 및 시각화를 직접 해봄으로써 클라우드에서의 분산 데이터 처리 원리에 대해 이해하는 과정입니다.
+* 내용은 아래의 두 섹션으로 구성되어 있습니다.
+ * 클라우드에서의 분산 데이터 처리에 대한 이해
+ * Zeppelin을 이용한 빅 데이터 처리 및 시각화 예제
+
 ###[8. SDN Lab](https://github.com/SmartX-Labs/Mini/wiki/Lab-8.-SDN)
-* SDN Lab은 SDN Network에 대한 이해화 지금껏 구성된 Playground에서 SDN 제어기를 통해 Playground의 Network를 전반적으로 다뤄보는 과정을 담고 있습니다.
-이 실습에서는 크게 두가지 시나리오를 담고있는데, OpenFlow를 지원하는 스위치가 있을 경우 직접 switch를 세팅해보고 다뤄보는 실습과 물리적 switch가 없는 경우에 Mininet을 통해 간접적으로 SDN network를 경험해볼 수 있는 경우로 나뉘어져 있습니다. 
+* SDN Lab은 SDN Network에 대한 이해와 지금껏 구성된 Playground에서 SDN 제어기를 통해 Playground의 Network를 전반적으로 다뤄보는 과정을 담고 있습니다.
+이 실습에서는 크게 두가지 시나리오를 담고 있는데, OpenFlow를 지원하는 스위치가 있을 경우 직접 switch를 세팅해보고 다뤄보는 실습과 물리적 switch가 없는 경우에 Mininet을 통해 간접적으로 SDN network를 경험해볼 수 있는 경우로 나뉘어져 있습니다. 
 사용하는 SDN 제어기는 ONOS(Open Network Operating System)으로, 실습은 SDN Network에 대한 이해와 간단한 Flow 제어 예제를 다루고 있습니다.  
 * 내용은 아래의 세 섹션으로 구성되어 있습니다.
  * SDN Controller 구축
