@@ -10,36 +10,36 @@
 (아직 버전 관리에 미숙하여 적절한 버전명으로 보기 어려우나 향후 개선을 위하여 기존의 기록 그대로 남겨둡니다.)
 
 ###v6r1 (May 2016)
-* Slide Download: [Cluster_Lab_v6r1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Tower/Cluster_Lab_v6r1.pdf)
+* Slide Download: [Cluster_Lab_v6r1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Cluster/Cluster_Lab_v6r1.pdf)
 * Release Note
  * 소프트웨어 설치에 앞서 클러스터 구성을 위한 각 머신의 우분투 사용자 계정 설정을 선행하도록 순서 변경
  * 검수자 피드백 반영하여 기타 오류 수정 및 세부 내용 추가
  
 ###v5 (May 2016)
-* Slide Download: [Cluster_Lab_v6r1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Tower/Cluster_Lab_v5.pdf)
+* Slide Download: [Cluster_Lab_v5.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Cluster/Cluster_Lab_v5.pdf)
 * Release Note
  * HDFS의 설치 과정 난이도가 높으므로 HDFS 설치를 옵션으로 변경하고 이에 따라 HDFS가 없는 환경에서의 Spark와 Zeppelin 설정 방법 추가
  * HDFS 설치 과정 다시 정리
  * 기타 오류 수정 및 세부 내용 추가
 
 ###v4r1 (May 2016)
-* Slide Downloaad: [Cluster_Lab_v4r1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Tower/Cluster_Lab_v4r1.pdf)
+* Slide Downloaad: [Cluster_Lab_v4r1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Cluster/Cluster_Lab_v4r1.pdf)
 * Release Note
  * 검수자 피드백 반영하여 오류 수정 및 세부 내용 추가 
 
 ###v3r3 (May 2016)
-* Slide Download: [Cluster_Lab_v3r3.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Tower/Cluster_Lab_v3r3.pdf)
+* Slide Download: [Cluster_Lab_v3r3.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Cluster/Cluster_Lab_v3r3.pdf)
 * Release Note
  * 클러스터 오버뷰 슬라이드 추가
  * Mesos와 HDFS의 설치 순서 개요 슬라이드 추가
  * 기타 세부 내용 정리 및 보강
 
 ###v2 (May 2016)
-* Slide Download: [Cluster_Lab_v2.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Tower/Cluster_Lab_v2.pdf)
+* Slide Download: [Cluster_Lab_v2.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Cluster/Cluster_Lab_v2.pdf)
 * Release Note
  * 실습에 사용할 Spark와 Zeppelin 버전 수정
 
 ###v1 (Apr 2016)
-* Slide Download: [Cluster_Lab_v1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Tower/Cluster_Lab_v1.pdf)
+* Slide Download: [Cluster_Lab_v1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Cluster/Cluster_Lab_v1.pdf)
 * Release Note
  * (구)Analytics Lab에서 소프트웨어 설치 및 설정 부분을 바탕으로 Cluster Lab 초안 제작
