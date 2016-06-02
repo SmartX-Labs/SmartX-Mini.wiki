@@ -9,29 +9,29 @@
 (아직 버전 관리에 미숙하여 적절한 버전명으로 보기 어려우나 향후 개선을 위하여 기존의 기록 그대로 남겨둡니다.)
 
 ###0.5 (May 2016)
-* Slide Download: [Tower_Lab_v1.3.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-3.%20Tower/Tower_Lab_v1.3.pdf)
+* Slide Download: [InterConnect_Lab_v05.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-2.%20InterConnect/InterConnect_Lab_v05.pdf)
 * Release Note
  * 발생한 문제 피드백, 제목 수정
  * 내용 순서 변경
 
 ###0.4 (May 2016)
-* Slide Download: [Tower_Lab_v1.3.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-3.%20Tower/Tower_Lab_v1.3.pdf)
+* Slide Download: [InterConnect_Lab_v04.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-2.%20InterConnect/InterConnect_Lab_v04.pdf)
 * Release Note
  * 오타 및 문구 수정
  
 ###0.3 (May 2016)
-* Slide Downloaad: [Build_Lab_v1.2.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-3.%20Tower/Build_Lab_v1.2.pdf)
+* Slide Downloaad: [InterConnect_Lab_v03.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-2.%20InterConnect/InterConnect_Lab_v03.pdf)
 * Release Note
  * 각 내용의 제목 및 순서 수정
  * 내용에 들어간 이미지 추가 및 수정
 
 ###0.2 (May 2016)
-* Slide Download: [Build_Lab_v1.1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-3.%20Tower/Build_Lab_v1.1.pdf)
+* Slide Download: [InterConnect_Lab_v02.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-2.%20InterConnect/InterConnect_Lab_v02.pdf)
 * Release Note
  * Release Note에 대한 히스토리 작성
 
 ###0.1 (April 2016)
-* Slide Download: [Build_Lab_v1.0.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-3.%20Tower/Build_Lab_v1.0.pdf)
+* Slide Download: [InterConnect_Lab_v01.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-2.%20InterConnect/InterConnect_Lab_v01.pdf)
 * Release Note
  * 단어 교정 및 그림 추가 & 수정.
  * Playground 구축을 위한 라즈베리 파이 소프트웨어(SNMP, Flume, Kafka 등) 설치 부분 추가 
