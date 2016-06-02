@@ -46,7 +46,7 @@ SmartX Labs는 누구나 손쉽게 IoT-Cloud 환경을 구축하고 경험할 �
  * Spark와 Zeppelin 설치
  * HDFS 설치 (선택)
 
-###[7. Analytics Lab]
+###[7. Analytics Lab](https://github.com/SmartX-Labs/Mini/wiki/Lab-7.-Analytics)
 * Analytics Lab은 Cluster Lab에서 구축한 분석 엔진을 활용하여 빅 데이터 처리 및 시각화를 직접 해봄으로써 클라우드에서의 분산 데이터 처리 원리에 대해 이해하는 과정입니다.
 * 내용은 아래의 두 섹션으로 구성되어 있습니다.
  * 클라우드에서의 분산 데이터 처리에 대한 이해
