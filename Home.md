@@ -40,7 +40,7 @@ SmartX Labs Mini는 누구나 손쉽게 IoT-Cloud 환경을 구축하고 경험�
  * 3-Tier web application 구축
  * Appendix: Docker private registry 사용해보기
 
-###5.
+###[5. WebApp Lab]
 ###[6. Cluster Lab](https://github.com/SmartX-Labs/Mini/wiki/Lab-6.-Cluster)
 * Cluster Lab은 클라우드에서 여러 대의 머신을 마치 하나의 컴퓨터인 것처럼 활용할 수 있게 해주는 Mesos와 HDFS, 그리고 이러한 컴퓨팅 자원을 활용한 빅 데이터 분석 도구의 예로 Spark와 Zeppelin에 대해 알아보고 설치해보는 과정입니다.
 * 내용은 아래의 네 섹션으로 구성성되어 있으며, HDFS 설치는 난이도가 높으므로 희망자에 한해 진행할 수 있습니다.
