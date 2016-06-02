@@ -16,6 +16,6 @@
  * Network Emulaotr(Mininet)을 이용하는 버전으로 수정
 
 ###0.1 (April 2016)
-* Slide Download: [SDN_Lab_v0.1.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-8.%20SDN/SDN_Lab_v0.1%20.pdf)
+* Slide Download: [SDN_Lab_v0.1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-8.%20SDN/SDN_Lab_v0.1.pdf)
 * Release Note
   * 물리 Switch를 이용한 SDN Network 실습 자료 
