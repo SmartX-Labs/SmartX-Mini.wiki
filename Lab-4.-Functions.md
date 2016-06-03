@@ -7,6 +7,7 @@
  * 3-Tier web application 구축
  * Appendix: Docker private registry 사용해보기
 
+##Slides Release History
 ###1.1.0 (June 2016)
 * Slide Download: [Functions_Lab_v1.1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-4.%20Functions/Functions_Lab_v1.1.pdf)
 * Release Note
