@@ -1,4 +1,4 @@
-##InterConnect Lab
+#InterConnect Lab
 ![](https://raw.githubusercontent.com/SmartX-Labs/Mini/master/images/Lab2.InterConnect.JPG)
 * InterConnetc Lab은 이전 Lab에서 구축한 Box에 다른 기기를 연결하고, 연결된 기기에 대한 리소스 정보들을 확인합니다. 이를 위해 SNMP, Flume, Kafka등을 사용하며, 수집한 상태 정보 데이터를 확인하는 예제를 포함하고 있습니다.
 * 내용은 아래의 세 섹션으로 구성되어 있습니다.
