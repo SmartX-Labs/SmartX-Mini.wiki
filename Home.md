@@ -1,4 +1,4 @@
-##Welcome to the SmartX Labs Mini!
+#Welcome to the SmartX Labs Mini!
 ![](https://raw.githubusercontent.com/SmartX-Labs/Mini/master/images/SmartX-Labs%20Mini%20Details.JPG)
 
 SmartX Labs Mini는 그 중에서도 Raspberry Pi로 대표되는 IoT 기기를 어떻게 클라우드와 연관지어 다양한 서비스를 할 수 있을 지를 초점으로 하고 있습니다. 이를 위해 SmartX Labs의 취지에 맞춰 일반 PC 수준의 컴퓨터와 35$의 교육용 싱글 보드 컴퓨터를 활용하므로 부담없는 비용으로 IoT-μCloud를 구축할 수 있게끔 하였습니다. 이후 각 박스를 구성하고 서로 연결함으로써 전체 박스를 관제할 수 있게 만들며, 이를 통해 다양한 서비스를 동작시키고 그 결과를 확인할 수 있는 실습을 진행합니다. 여러 박스의 자원을 통합하여 빅 데이터 분석등에 사용할 수 있게 만드는 기초도 다루며, SDN 환경을 경험할 수 있는 기회도 제공하고 있습니다.
