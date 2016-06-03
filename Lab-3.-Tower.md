@@ -1,4 +1,8 @@
-#Tower Lab in SmartX Labs
+#Tower Lab
+![](https://raw.githubusercontent.com/SmartX-Labs/Mini/master/images/Lab3.Tower.JPG)
+![](https://raw.githubusercontent.com/SmartX-Labs/Mini/master/images/Lab1to3.JPG)
+
+
 * Tower Lab은 앞선 Lab에서 구축한 Playground의 관제를 위한 Control Tower의 개념을 이해하고 실제로 구축하는 과정입니다. 이를 위해 Kafka를 통해 수집한 상태 정보 데이터를 시각화하는 예제를 포함하고 있습니다.
 * 내용은 아래의 세 섹션으로 구성되어 있습니다.
  * Control Tower 구축
