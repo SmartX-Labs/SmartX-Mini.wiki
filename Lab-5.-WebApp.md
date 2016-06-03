@@ -12,7 +12,7 @@
 * Release Note
  * node.js 기반 WebApp 코드 수정
 
-###1.0.0 (May 2016)
-* Slide Download: 상위호환 버전인 1.1.0을 사용해주세요.
+###0.1.0 (May 2016)
+* Slide Download: 상위호환 버전인 0.3.0을 사용해주세요.
 * Release Note
   * 최초 버전 제작
