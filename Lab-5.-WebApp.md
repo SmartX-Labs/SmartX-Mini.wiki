@@ -8,7 +8,7 @@
 
 ##Slides Release History
 ###0.3.0 (June 2016)
-* Slide Download: [WebApp_v0.3.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-5.WebApp/WebApp%20v0.3.pdf)
+* Slide Download: [WebApp_v0.3.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-5.%20WebApp/WebApp%20v0.3.pdf)
 * Release Note
  * node.js 기반 WebApp 코드 수정
 
