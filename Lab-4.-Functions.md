@@ -1,4 +1,4 @@
-##Functions Lab
+#Functions Lab
 ![](https://raw.githubusercontent.com/SmartX-Labs/Mini/master/images/Lab4.Functions.JPG)
 
 * Functions Lab은 지금껏 사용해왔던 Docker의 개념과 기본적인 사용법을 다시 한 번 리뷰하고, Docker의 강점 중 하나인 Docker Hub를 이용하여 Docker container 기반의 3-Tier web application 을 실제로 구축해보는 과정을 담고 있습니다.
