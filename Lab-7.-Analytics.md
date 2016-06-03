@@ -3,3 +3,17 @@
 * 내용은 아래의 두 섹션으로 구성되어 있습니다.
  * 클라우드에서의 분산 데이터 처리에 대한 이해
  * Zeppelin을 이용한 빅 데이터 처리 및 시각화 예제
+
+##Slides Release History
+(아직 버전 관리에 미숙하여 적절한 버전명으로 보기 어려우나 향후 개선을 위하여 기존의 기록 그대로 남겨둡니다.)
+
+###v3 (May 2016)
+* Slide Download: TBD
+* Release Note
+ * 빅데이터 처리 이해 및 실습 부분을 바탕으로 초안 작성
+ * 내용 일부 수정
+
+###v2r2 (Oct 2015)
+* Slide Download: TBD
+* Release Note
+ * (구)Analytics Lab
