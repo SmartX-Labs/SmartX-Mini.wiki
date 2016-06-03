@@ -5,3 +5,14 @@
  * node.js 개발 환경 및 기본적인 예제 코드
  * Raspberry Pi 온습도 측정 앱 구축
  * node.js 기반 WebApp 구축
+
+
+###0.5.0 (June 2016)
+* Slide Download: [Functions_Lab_v1.1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-4.%20Functions/Functions_Lab_v1.1.pdf)
+* Release Note
+ * node.js 기반 WebApp 코드 수정
+
+###1.0.0 (May 2016)
+* Slide Download: 상위호환 버전인 1.1.0을 사용해주세요.
+* Release Note
+  * 최초 버전 제작
