@@ -13,7 +13,7 @@
 
 
 ###0.8 (April 2016, written by 남택호)
-* Slide Download: [Box_Lab_v0.8.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-1.%20Box/Box_Lab_v0.8.pdf)
+* Slide Download: [Box_Lab_v0.8.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-1.%20Box/Box_Lab_v0.8.pdf)
 * Release Note
  * Box Lab 최종본 작성: 실습 진행 중 발생한 이슈에 대한 개선사항 추가, Docker Container Command 관련 이슈 해결
 
