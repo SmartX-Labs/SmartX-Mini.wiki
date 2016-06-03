@@ -1,4 +1,5 @@
-#SDN Lab in SmartX Labs
+#SDN Lab
+![](https://raw.githubusercontent.com/SmartX-Labs/Mini/master/images/Lab8.SDN.JPG)
 * SDN Lab은 SDN Network에 대한 이해화 지금껏 구성된 Playground에서 SDN 제어기를 통해 Playground의 Network를 전반적으로 다뤄보는 과정을 담고 있습니다.
 이 실습에서는 크게 두가지 시나리오를 담고있는데, OpenFlow를 지원하는 스위치가 있을 경우 직접 switch를 세팅해보고 다뤄보는 실습과 물리적 switch가 없는 경우에 Mininet을 통해 간접적으로 SDN network를 경험해볼 수 있는 경우로 나뉘어져 있습니다. 
 사용하는 SDN 제어기는 ONOS(Open Network Operating System)으로, 실습은 SDN Network에 대한 이해와 간단한 Flow 제어 예제를 다루고 있습니다.  
