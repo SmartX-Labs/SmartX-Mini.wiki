@@ -8,12 +8,12 @@
 (아직 버전 관리에 미숙하여 적절한 버전명으로 보기 어려우나 향후 개선을 위하여 기존의 기록 그대로 남겨둡니다.)
 
 ###v3 (May 2016)
-* Slide Download: TBD
+* Slide Download: [Analytics_Lab_v3.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-7.%20Analytics/Analytics_Lab_v3.pdf)
 * Release Note
  * 빅데이터 처리 이해 및 실습 부분을 바탕으로 초안 작성
  * 내용 일부 수정
 
 ###v2r2 (Oct 2015)
-* Slide Download: TBD
+* Slide Download: [Analytics_Lab_v2r2.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-7.%20Analytics/Analytics_Lab_v2r2.pdf)
 * Release Note
  * (구)Analytics Lab
