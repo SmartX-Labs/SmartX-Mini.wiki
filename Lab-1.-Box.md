@@ -11,6 +11,10 @@
 ##Slides Release History
 (아직 버전 관리에 미숙하여 적절한 버전명으로 보기 어려우나 향후 개선을 위하여 기존의 기록 그대로 남겨둡니다.)
 
+###0.9 (April 2016, written by 남택호)
+* Slide Download: [Box_Lab_v0.9.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-1.%20Box/Box_Lab_v0.9.pdf)
+* Release Note
+ * Box Lab 내용 개선 및 추가: 불필요한 Prerequisite 제거(미러사이트 변경), NUC 디바이스 세팅에 대한 Appendix 추가
 
 ###0.8 (April 2016, written by 남택호)
 * Slide Download: [Box_Lab_v0.8.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-1.%20Box/Box_Lab_v0.8.pdf)
