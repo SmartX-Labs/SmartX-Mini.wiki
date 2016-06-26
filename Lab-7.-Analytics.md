@@ -8,6 +8,11 @@
 ##Slides Release History
 (아직 버전 관리에 미숙하여 적절한 버전명으로 보기 어려우나 향후 개선을 위하여 기존의 기록 그대로 남겨둡니다.)
 
+###v4r1 (June 2016)
+* Slide Download: [Analytics Lab v4r1.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-7.%20Analytics/Analytics%20Lab%20v4r1.pdf)
+* Release Note
+ * Pyspark 및 Wordcount 예제 실행 방식 개선
+
 ###v3 (May 2016)
 * Slide Download: [Analytics_Lab_v3.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-7.%20Analytics/Analytics_Lab_v3.pdf)
 * Release Note
