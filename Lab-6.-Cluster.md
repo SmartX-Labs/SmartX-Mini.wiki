@@ -10,6 +10,14 @@
 ##Slides Release History
 (아직 버전 관리에 미숙하여 적절한 버전명으로 보기 어려우나 향후 개선을 위하여 기존의 기록 그대로 남겨둡니다.)
 
+###v6r2 (June 2016)
+* Slide Download: [Cluster_Lab_v6r2.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Cluster/Cluster_Lab_v6r2.pdf)
+* Release Note
+ * 환경 설정 순서 변경
+ * Mesos 설치 방법 설명 보완
+ * HDFS 설치 방법 수정, 그에 따른 Spark 및 Zeppelin 설치 방법 수정
+ * TOWER_IP 등 표시 통일
+
 ###v6r1 (June 2016)
 * Slide Download: [Cluster_Lab_v6r1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Cluster/Cluster_Lab_v6r1.pdf)
 * Release Note
