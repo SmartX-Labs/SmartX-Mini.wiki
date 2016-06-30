@@ -11,7 +11,7 @@
 (아직 버전 관리에 미숙하여 적절한 버전명으로 보기 어려우나 향후 개선을 위하여 기존의 기록 그대로 남겨둡니다.)
 
 ###v6r3 (June 2016)
-* Slide Download: [Cluster_Lab_v6r2.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Cluster/Cluster_Lab_v6r2.pdf)
+* Slide Download: [Cluster_Lab_v6r3.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Cluster/Cluster_Lab_v6r3.pdf)
 * Release Note
  * Zeppelin Standalone 모드에 대한 설명을 추가하여 머신이 한 대밖에 없을 경우에도 차후 Analytics Lab 진행에 지장이 없도록 하였음
 
