@@ -9,6 +9,13 @@
 ##Slides Release History
 (아직 버전 관리에 미숙하여 적절한 버전명으로 보기 어려우나 향후 개선을 위하여 기존의 기록 그대로 남겨둡니다.)
 
+###0.6 (July 2016)
+* Slide Download: [InterConnect_Lab_v06.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-2.%20InterConnect/InterConnect_Lab_v06.pdf)
+* Release Note
+ * Raspberry Pi 및 Hypriot에 대한 간단한 설명 추가
+ * 편의를 위한 내용 추가
+ * 목차 추가
+
 ###0.5 (May 2016)
 * Slide Download: [InterConnect_Lab_v05.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-2.%20InterConnect/InterConnect_Lab_v05.pdf)
 * Release Note
