@@ -8,7 +8,11 @@
  * HDFS 설치 (선택)
 
 ##Slides Release History
-(아직 버전 관리에 미숙하여 적절한 버전명으로 보기 어려우나 향후 개선을 위하여 기존의 기록 그대로 남겨둡니다.)
+
+###0.6.4 (July 2016)
+* Slide Download: [Cluster_Lab-0.6.4.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Cluster/Cluster_Lab-0.6.4.pdf)
+* Release Note
+ * Zeppelin 설치 방법 누락된 부분 추가
 
 ###v6r3 (June 2016)
 * Slide Download: [Cluster_Lab_v6r3.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-6.%20Cluster/Cluster_Lab_v6r3.pdf)
