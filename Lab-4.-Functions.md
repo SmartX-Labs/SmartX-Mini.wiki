@@ -9,7 +9,8 @@
 
 ##Slides Release History
 ###0.1.1 (June 2016)
-* Slide Download: [Functions_Lab_v1.1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-4.%20Functions/Functions_Lab_v1.1.pdf)
+* Slide Download: [Functions_Lab_v0.1.1.pdf](https://github.com/SmartX-Labs/Mini/blob/master/Lab-4.%20Functions/Functions_Lab_v0.1.1.pdf)
+* Demo Video: [Functions_Lab_Demo_v0.1.1.mp4](https://github.com/SmartX-Labs/Mini/blob/master/Lab-4.%20Functions/Functions_Lab_Demo_v0.1.1.mp4)
 * Release Note
  * wordpress url에 대해 일부 혼동을 줄 수 있는 표현 수정
 
