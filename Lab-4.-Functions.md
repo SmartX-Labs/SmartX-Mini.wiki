@@ -8,12 +8,12 @@
  * Appendix: Docker private registry 사용해보기
 
 ##Slides Release History
-###1.1.0 (June 2016)
+###0.1.1 (June 2016)
 * Slide Download: [Functions_Lab_v1.1.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-4.%20Functions/Functions_Lab_v1.1.pdf)
 * Release Note
  * wordpress url에 대해 일부 혼동을 줄 수 있는 표현 수정
 
-###1.0.0 (May 2016)
+###0.1.0 (May 2016)
 * Slide Download: 상위호환 버전인 1.1.0을 사용해주세요.
 * Release Note
   * 최초 버전 제작
