@@ -13,6 +13,7 @@
 
 ###0.9 (June 2016, written by 남택호)
 * Slide Download: [Box_Lab_v0.9.pdf](https://github.com/SmartX-Labs/Mini/raw/master/Lab-1.%20Box/Box_Lab_v0.9.pdf)
+* PowerPoint File Download: [Box_Lab_v0.9.pptx](https://github.com/SmartX-Labs/Mini/raw/master/Lab-1.%20Box/Box_Lab_v0.9.pptx)
 * Release Note
  * Box Lab 내용 개선 및 추가: 불필요한 Prerequisite 제거(미러사이트 변경), NUC 디바이스 세팅에 대한 Appendix 추가
 
